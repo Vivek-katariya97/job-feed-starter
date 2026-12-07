@@ -1,0 +1,9 @@
+[project]
+name = "job-feed-starter"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["flask>=3.0,<4", "gunicorn>=22.0"]
+
+[tool.pytest.ini_options]
+# lets plain `pytest` (not only `python -m pytest`) import jobfeed/ and app.py
+pythonpath = ["."]
